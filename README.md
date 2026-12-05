@@ -6,6 +6,45 @@ This project develops an end-to-end data analytics and AI-powered customer reten
 
 The project covers data cleaning, SQL analysis, churn prediction, customer segmentation, recharge prediction, revenue-at-risk prioritization, ticket classification, policy-based Retrieval-Augmented Generation (RAG), and an LLM-powered Retention Copilot.
 
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A["Raw Subscriber, Recharge and Ticket Data"]
+    B["Data Cleaning and Validation"]
+    C[("SQLite Database")]
+    D["SQL Analytics"]
+    E["Feature Engineering"]
+    F["Random Forest Churn Prediction"]
+    G["KMeans Customer Segmentation"]
+    H["Ridge / Lasso Spend Prediction"]
+    I["Revenue-at-Risk Prioritization"]
+    J["Ticket Classification and Extraction"]
+    K["Policy Documents"]
+    L["RAG Assistant - Embeddings + ChromaDB"]
+    M["Retention Copilot"]
+    N["Validated Retention Briefs"]
+
+    A --> B
+    B --> C
+    C --> D
+    C --> E
+    E --> F
+    E --> G
+    E --> H
+    F --> I
+    H --> I
+    A --> J
+    K --> L
+    F --> M
+    G --> M
+    I --> M
+    L --> M
+    M --> N
+```
+
+
 ### Project Objectives
 
 - Prepare and validate subscriber and recharge datasets.
