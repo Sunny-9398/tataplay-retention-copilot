@@ -641,3 +641,17 @@ The Tata Play Capstone Project demonstrates an end-to-end customer analytics and
 The project successfully generated churn predictions, actionable customer segments, revenue-at-risk priorities, policy-grounded answers and 15 validated retention briefs.
 
 The solution provides a foundation for a more advanced, production-ready customer retention platform.
+
+## Project Dashboard Visuals
+
+### 1. Churn Prediction
+![Churn Prediction](assets/01_churn_prediction.png)
+
+### 2. Customer Segmentation
+![Customer Segmentation](assets/02_customer_segmentation.png)
+
+### 3. RAG Evaluation
+![RAG Evaluation](assets/03_rag_evaluation.png)
+
+### 4. Retention Copilot
+![Retention Copilot](assets/04_retention_copilot.png)
